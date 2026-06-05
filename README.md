@@ -120,9 +120,7 @@ Uygulama modern, kullanıcı dostu bir arayüz sunar:
 ## 👥 Ekip
 
 - Yusuf Nokay (2211505026)
-- Berkuk Çelik (2211505002)
-- Ramazan Ayaz (2211505064)
-
+  
 ## 📄 Lisans
 
 Bu proje eğitim amaçlı geliştirilmiştir.
