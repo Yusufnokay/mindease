@@ -1,0 +1,38 @@
+name: mindease
+description: AI-powered mental health companion app
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.2
+  firebase_core: ^2.24.2
+  firebase_auth: ^4.15.3
+  cloud_firestore: ^4.13.6
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+  provider: ^6.1.1
+  flutter_svg: ^2.0.9
+  google_fonts: ^6.1.0
+  fl_chart: ^0.70.0
+
+  # --- ÖDEV İÇİN EKLENEN VE GÜNCELLENEN PAKETLER ---
+  http: ^1.2.0 # Dış servis API'sinden (ZenQuotes) veri çekebilmek için ŞART.
+  intl: ^0.19.0 # Sohbet ekranındaki saat formatı (DateFormat) için versiyonu güncelledik.
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+  hive_generator: ^2.0.1
+  build_runner: ^2.4.7
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
+    - assets/icons/
