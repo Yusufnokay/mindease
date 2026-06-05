@@ -119,7 +119,7 @@ Uygulama modern, kullanıcı dostu bir arayüz sunar:
 
 ## 👥 Ekip
 
-- Yusuf Nokay (2211505026)
+- Yusuf Nokay 
   
 ## 📄 Lisans
 
